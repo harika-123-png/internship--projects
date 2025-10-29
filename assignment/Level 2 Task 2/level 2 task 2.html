@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Webpage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="main-nav">
+            <div class="logo">My Website</div>
+            <ul class="nav-links">
+                <li><a href="./clay.jpg">Home</a></li>
+                <li><a href="./coffe.jpg">About</a></li>
+                <li><a href="./image.jpg">Services</a></li>
+                <li><a href="./laptop.jpg">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Welcome to Our Website</h1>
+            <p>This is the main content area.</p>
+        </section>
+        <section class="content">
+            <h2>Some content here</h2>
+            <p>More details and information go here.</p>
+            <p>Even more text to fill up the space and demonstrate responsiveness.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 My Website</p>
+    </footer>
+    <script>
+        const hamburger=document.querySelector('.hamburger');
+        const navLinks=documnet.querySelector('.nav-links');
+        hamburger.addEventListener('click',()=>{
+            navLinks.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

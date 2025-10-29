@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+    <div class="gallery">
+        <div class="thumbnail-container">
+            <img src="./clay.jpg" alt="Image 1" data-full="./clay.jpg">
+        </div>
+        <div class="thumbnail-container">
+            <img src="./laptop.jpg" alt="Image 2" data-full="./laptop.jpg">
+        </div>
+        <div class="thumbnail-container">
+            <img src="./coffe.jpg" alt="Image 3" data-full="./coffe.jpg">
+        </div>
+    </div>
+    <div class="overlay">
+        <span class="close-btn">&times;</span>
+        <img src="" alt="Full Image" class="full-image">
+    </div>
+    <script>
+        const thumbnails=document.querySelectorAll('.thumbnail-container img');
+        const overlay=document.querySelector('.overlay');
+        const fullImage=document.querySelector('.full-image');
+        const closeBtn=document.querySelector('.close-btn');
+        thumbnails.forEach(thumb=>{
+            thumb.addEventListener('click',() => {
+                fullImage.src=thumb.dataset.full;
+                overlay.style.display='flex';
+            });
+        });
+        closeBtn.addEventListener('click',()=>{
+            overlay.style.display='none';
+        });
+        overlay.addEventListener('click',(event) =>{
+            if(event.target===overlay){
+                overlay.style.display='none';
+            }
+        });
+    </script>
+</body>
+</html>

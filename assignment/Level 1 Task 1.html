@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Webpage</title>
+    <style>
+        body{
+            font-family: sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        nav{
+            background-color: #333;
+            color: white;
+            padding: 10px 0;
+            margin-bottom: 20px;
+        }
+        nav ul{
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            text-align: center;
+            
+        }
+        nav ul li{
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+        }
+        nav ul li a:hover{
+            background-color: #555;
+        }
+        h1{
+            color: #007bff;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .paragraph-container{
+            background-color: #e9ecef;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .paragraph-container p{
+            line-height: 1.6;
+        }
+        .image-container{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .image-container img{
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .form-container{
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 300px;
+            margin: 0 aut
+        }
+        .form-container label{
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .form-container input[type="text"] {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-bottom: 15px;
+            width: calc(100%-22px);
+            box-sizing: border-box;
+        }
+        .form-container button[type="submit"] {
+            background-color: #28a745;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .form-container button[type="submit"]:hover {
+            background-color: #1e7e34;
+        }
+        p{
+            line-height: 1.6;
+        }
+        img{
+            display: block;
+            margin: 20px auto;
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ccc;
+            box-shadow: 2px 2px 5px #888888;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="./laptop.jpg">Home</a></li>
+            <li><a href="./clay.jpg">About</a></li>
+            <li><a href="./coffe.jpg">Services</a></li>
+        </ul>
+    </nav>
+    <h1>Welcome to My Simple Webpage</h1>
+    <div class="paragraph-container">
+    <p>This is a basic paragraph of text to demonstrate the 
+       structure of simple webpage.You can add more interesting
+       content here,describing your interests,sharing information,
+       or anything else you'd like!</p>
+    </div>
+    <div class="image-container">
+    <img src="./image.jpg" alt="Placeholder Image">
+    </div>
+    <div class="form=container">
+        <form action="/submit-data" method="POST">
+        <label for="name">Enter your name:</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+        <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
